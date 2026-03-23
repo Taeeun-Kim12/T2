@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>유치찬란 구구단 게임 ✨</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1 class="rainbow-text">✨ 구구단 마스터 ✨</h1>
+            <div class="score-board">
+                점수: <span id="score">0</span> 🌟
+            </div>
+            <div class="combo-board" id="combo-board" style="display: none;">
+                <span id="combo">0</span> 콤보! 🔥
+            </div>
+        </header>
+
+        <main>
+            <div class="question-container" id="question-container">
+                <span id="num1">?</span>
+                <span class="operator">×</span>
+                <span id="num2">?</span>
+                <span class="operator">=</span>
+            </div>
+
+            <div class="input-container">
+                <input type="number" id="answer-input" placeholder="정답은?" autocomplete="off" autofocus>
+                <button id="submit-btn">짜잔!</button>
+            </div>
+
+            <div id="feedback" class="feedback">화이팅! 💪</div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
